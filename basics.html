@@ -1,0 +1,168 @@
+
+<!--This is how you create a comment in an HTML file-->
+
+<!--The foundation of an HTML file can be made on VScode by pressing "!" and enter as a shortcut-->
+<!DOCTYPE html> <!--If not on VScode, every character must be typed by hand-->
+<html lang="en"> <!--This is important for displaying the right language-->
+<!--The header is the brains of the HTML operation-->
+<head>
+    <meta charset="UTF-8"> <!--UTF-8 is the updated unicode library for HTML characters-->
+    <!--This just makes sure the screen is fully utilized - 1:1-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <!--The Title is just the words you see on the webpage's tab basically-->
+    <title>Basic Webpage</title>
+    <!--Link allows the file to connect with other resources - this links to a CSS file for style info -->
+    <link rel="stylesheet" href="basics.css"/>
+</head>
+
+<!--This style element is for the text formatting section later - usually put in a CSS file but I chose to put
+here just for simpler viewing-->
+<style>
+    /*Must use C style comments in style because the coding switches to CSS*/
+    
+    /*When just using an element in a selector it applies to all of those used in the document*/
+    body {
+        text-align: center; /*Everything in the body is centered unless given additional instructions*/
+    }
+    
+    /*This selector groups applies these facets to: tables, table headers and table data*/
+    table, th, td { 
+        border: 1px solid black; /*Table border is 1 pixel thick and colored black*/
+        margin: 0 auto; /*Quick way to center a table*/
+        border-collapse: collapse; /*Eliminates any potential empty gaps between cells*/
+    }
+    
+    /*td = table data (text/pics/charts/etc.)*/
+    td {
+        padding: 8px; /*Creats 8 pixels of empty space between table data and any object around it*/
+    }
+</style>
+
+<!--The body is where the brain, or header, tells the code to act using the appropriate charset and CSS info-->
+<body>
+    <h1 style="text-align: center;">Hello, Welcome to the Basics.</h1>
+
+<!--Starting with basic text-->
+<h1><i><ins>Fundamentals of Creating text</i></ins></h1>
+        <h2>Headers go from h1 to h6. The previous was h1 and this is h2.</h2>
+            <h3>This is h3.</h3>
+                <h4>Here is h4.</h4>
+                    <h5>And h5.</h5>
+                        <h6>Finally, h6.</h6>
+    <!--It's not needed to indent for new lines, but if you want to be a clean coder it kind of is-->                        
+    <p>The paragraph element is a quick and easy way to put large amounts of text on screen. 
+        There's not really much of a difference between &ltp&gt and headers, other than
+        semantics and hierarchies in code.</p>
+    <!--For special characters that are used in code, use their address
+    e.g., < = &lt and > = &gt-->
+    <p>The &ltbr&gt is also an element used a lot. It's used for putting content on a new line.</p>
+    <h4>For example...</h4> <!--Fun Fact: the standard <p> is just h4 but not boldened-->
+        <p>Ingredients for a Pizza:<br>- dough<br>- tomato sauce<br>- cheese<br>- pepperoni</p>
+
+<!--There are many platforms to practice coding it's really about what you're most comfortable with-->
+<h1><i><ins>Platforms for HTML</i></ins></h1>
+    <h3>Believe it or not, you can actually just use your PC's notepad to create a webpage.</h3>
+        <p>1) Create a .txt file and type the same stuff as you would here.
+            <br>2) Save it as a .htm file (Make sure it is .htm and not .html).
+            <br>3) When you're saving the file, encode it to UTF-8. That is VERY important to do. 
+        <br>4) Then open the file with a browser of your choice and it will display your hard work.</p>
+
+        <p><strong>Free online IDEs:</strong> W3 Schools, Playcode, CodePen, JSFiddle</p>
+
+<!--Some more necessary things to know-->
+<h1><i><ins>Making Your Text Stand Out</i></ins></h1>
+    <h3>Now that the text basics are out of the way let's get <em>fancy</em>. But let's make it quick too.</h3>
+
+<!--Table hierarchy: table -> table row -> table data-->
+<table>
+    <!--Italics-->
+    <tr>
+        <td>&lt;em&gt; and &lt;/em&gt; or &lt;i&gt; and &lt;/i&gt; italicize <i>text</i></td>
+    </tr>
+    <!--Text Color-->
+    <tr style="color: blue;">
+        <td>style="color:*color*;" inside an element tag changes text color</td>
+    </tr>
+    <!--Bold Text-->
+    <tr>
+        <td><strong>&lt;strong&gt; and &lt;/strong&gt; boldens text (or &lt;b&gt; and &lt;/b&gt;)</strong></td>
+    </tr>
+    <!--Background Color-->
+    <tr style="background-color: greenyellow;">
+        <td>style="background-color: *color*;" changes background color</td>
+    </tr>
+        <!-- Notice how the background color spans the entire width of the page by default -->
+    <!--Font Change-->
+    <tr style="font-family: Arial, Helvetica, sans-serif;">
+        <td>style="font-family:*font*;" changes text font if you're bored of the regular</td>
+    </tr>
+    <!--Text Size-->
+    <tr style="font-size: 200%;">
+        <td>style="font-size: *size%*;" changes text size</td>
+    </tr>
+    <!--Text Placement (Horizontal)-->
+    <tr style="text-align: center;">
+        <td>style="text-align: center;" within the element tags aligns your text to the center</td>
+    </tr>
+    <!--Text Placement (Horizontal) to the Left-->
+    <tr style="text-align: left;">
+        <td>or left with text-align: left</td>
+    </tr>
+    <!--Text Placement (Horizontal) to the Right-->
+    <tr style="text-align: right;">
+        <td>or right with text-align: right</td>
+    </tr>
+    <!--Small Text-->
+    <tr>
+        <td><small>&lt;small&gt; and &lt;/small&gt; makes small text, around the size of an h5</small></td>
+    </tr>
+    <!--Crossing Out and Underline-->
+    <tr>
+        <td>
+            &lt;del&gt; and &lt;/del&gt; cross out a selection of characters, while
+            &lt;ins&gt; and &lt;/ins&gt; underline
+            <br>
+            ex. I hate <del>Dasani</del> water. <ins>Nestle</ins>
+        </td>
+    </tr>
+    <!--Subscripts and Superscripts-->
+    <tr>
+        <td>
+            &lt;sub&gt; and &lt;/sub&gt; and
+            &lt;sup&gt; and &lt;/sup&gt; create subscripts and superscripts
+            for chemistry or math for example
+            <br>
+            ex. H<sub>2</sub>O and km<sup>2</sup>
+        </td>
+    </tr>
+    <!--Highlighting-->
+    <tr>
+        <td><mark>&lt;mark&gt; and &lt;/mark&gt; highlights text</mark></td>
+    </tr>
+    <!--Quotes-->
+    <tr>
+        <td>&lt;q&gt; and &lt;/q&gt; quotes <q>text</q></td>
+    </tr>
+    <!--Abbreviations-->
+    <tr>
+        <td>
+            &lt;abbr&gt; and &lt;/abbr&gt; abbreviates text, inside the first tag
+            is where you'll put the full name.
+            <br>
+            ex. The <abbr title="President of the United States">POTUS</abbr>
+            sat down with the leader of France.
+        </td>
+    </tr>
+    <!--Reversing Text-->
+    <tr>
+        <td>
+            For whatever reason you want to reverse the characters of a sentence,
+            &lt;bdo dir="rtl"&gt; and &lt;/bdo&gt; will do that.
+            <br>
+            ex. Fish can't talk. -> <bdo dir="rtl">Fish can't talk.</bdo>
+        </td> 
+    </tr>
+</table>
+    <h2 style="text-align: center;">End of Page.</h2>
+</body>
+</html>
